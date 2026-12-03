@@ -1,0 +1,4 @@
+# Ignore dependency folders
+node_modules/
+venv/
+__pycache__/
