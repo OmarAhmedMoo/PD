@@ -1,8 +1,4 @@
 body {
-  background-color: aqua;
+  color: rgb(136, 0, 255);
 }
 
-.list-item {
-  color: red;
-  text-decoration: none;
-}
